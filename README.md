@@ -8,10 +8,11 @@
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-2.0%20Flash-orange.svg)
 ![ChromaDB](https://img.shields.io/badge/Vector%20DB-ChromaDB-green.svg)
 ![Docker](https://img.shields.io/badge/Docker-Ready-2496ED.svg)
+[![Agensi Skill](https://img.shields.io/badge/Agent%20Skill-Agensi.io-f59e0b.svg)](https://www.agensi.io/skills/sanad-policy-decision-engine)
 
 **Turn 100+ page organizational policies, legal regulations, and vendor contracts into structured, evidence-grounded decisions with verifiable citations and measured abstention.**
 
-[Explore Live Demo](#-quick-start) • [Architecture](#-architecture) • [Empirical Benchmark](#-empirical-rag-benchmark--reliability-sla) • [Failure Analysis](evals/FAILURE_ANALYSIS.md) • [API Specs](#-api-endpoints)
+[Explore Live Demo](#-quick-start) • [AI Agent Skill](#-plug-and-play-ai-agent-skill-claude-code--codex--cursor) • [Architecture](#-architecture) • [Empirical Benchmark](#-empirical-rag-benchmark--reliability-sla) • [Failure Analysis](evals/FAILURE_ANALYSIS.md) • [API Specs](#-api-endpoints)
 
 <br/><br/>
 
@@ -20,6 +21,17 @@
 </p>
 
 </div>
+
+---
+
+## 🤖 Plug-and-Play AI Agent Skill (Claude Code • Codex • Cursor)
+
+Want to run Sanad's policy verification, prompt-injection screening, and contract redline auditing **directly inside your AI coding agent** without running a FastAPI server or managing external API keys?
+
+👉 **[Install Sanad Policy Decision Engine on Agensi](https://www.agensi.io/skills/sanad-policy-decision-engine)**
+
+* **Headless Agent CLI (`SKILL.md` Standard):** Designed natively for **Claude Code**, **OpenAI Codex**, and **Cursor** with structured `references/` rubrics and zero-key local execution (SQLite dense vectors out-of-the-box, plus optional local ChromaDB & `pypdf`).
+* **Local Privacy + Hybrid Due Diligence:** Keeps your internal policies and contracts on your own machine while pairing seamlessly with Agensi tools (Exa citations, Perplexity, web/PDF fetching, and company enrichment) when verifying public vendor compliance.
 
 ---
 
